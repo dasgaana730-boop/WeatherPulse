@@ -2,7 +2,7 @@
 
 ## About the Project
 
-WeatherPulse is a simple Python project that I developed as part of the SOSC Recruitment Challenge 2. It fetches current weather information for Mangaluru, Karnataka, using the Open-Meteo API and displays the results in the terminal.
+WeatherPulse is a simple Python project that fetches current weather information for Mangaluru, Karnataka, using the Open-Meteo API and displays the results in the terminal.
 
 The main purpose of this project is to understand how APIs work and how Python can retrieve information from an external source.
 
